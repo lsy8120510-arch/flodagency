@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://flodagency.co.kr/sitemap.xml
+Sitemap: https://flodagency.com/sitemap.xml
