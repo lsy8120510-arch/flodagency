@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flo-D | Design the Flow, Lead the Brand</title>
-<meta name="claude:search" content="Flo-D 디자인 에이전시의 반응형 홈페이지입니다. 블랙 배경에 영상 히어로, 서비스 흐름 배너, Web UX/UI와 Editorial 작업 포트폴리오 그리드, About 페이지(브랜드 소개와 비즈니스 영역 다이어그램), 분류 필터가 있는 Work 페이지가 있고, 작업을 클릭하면 확대된 상세 화면이 열립니다. 에이전시 포트폴리오 사이트, 회사 소개 웹사이트에 해당합니다.">
+<meta name="claude:search" content="Flo-D 디자인 에이전시의 반응형 홈페이지입니다. 블랙 배경에 영상 히어로, 서비스 흐름 배너, Web UX/UI, Editorial, Event Planning 작업 포트폴리오 그리드, About 페이지(브랜드 소개와 비즈니스 영역 다이어그램), 분류 필터가 있는 Work 페이지가 있고, 작업을 클릭하면 확대된 상세 화면이 열립니다. 에이전시 포트폴리오 사이트, 회사 소개 웹사이트에 해당합니다.">
 <meta name="description" content="Flo-D(플로디) 디자인 에이전시 — Design the Flow, Lead the Brand. 브랜드 아이덴티티, Web UX/UI, 에디토리얼, 모션·인터랙티브 디자인, 마케팅·전략 컨설팅.">
 <meta name="keywords" content="Flo-D, 플로디, flod, 디자인 에이전시, 브랜드 아이덴티티, UX/UI 디자인, 웹디자인, 편집디자인, 모션디자인, 마케팅 컨설팅">
 <meta name="naver-site-verification" content="33297c8807acc512967f94961db2d0b236f81894" />
@@ -124,6 +124,14 @@ nav a:hover::after{transform:scaleX(1)}
 .card:hover img,.card:focus-visible img{transform:scale(1.06)}
 .card:hover .cap,.card:focus-visible .cap,.card:hover .plus,.card:focus-visible .plus{opacity:1;transform:none}
 .card.hide{display:none}
+.chips{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:12.5px;line-height:1;padding:8px 12px;border:1px solid #3b2a4d;border-radius:16px;color:#dccdf0;background:rgba(180,60,230,.08)}
+.grid.feat .card.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.grid.feat{grid-auto-flow:dense}
+.wdesc{max-width:640px;margin:0 auto;text-align:center;color:#d6d6de;font-size:15px}
+#wgrid:not(.grid) .chips{justify-content:center;margin:20px 0 36px}
+#msc .chips{margin-top:20px}
+@media(max-width:480px){.grid.feat .card.big{grid-column:auto;grid-row:auto;aspect-ratio:300/183}}
 .more{display:block;margin:22px auto 0;min-width:96px;height:44px;padding:0 24px;border:0;border-radius:22px;background:var(--ac);color:#fff;font-weight:600;font-size:14px;transition:background .25s,transform .25s}
 .more:hover{background:#c55af2;transform:translateY(-2px)}
 @media(max-width:900px){.cat{grid-template-columns:minmax(0,1fr)}.cat .side{max-width:560px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -329,6 +337,7 @@ nav a[aria-current=page]::after{transform:scaleX(1)}
     <div class="pills" role="group" aria-label="작업 분류">
       <button id="f-web" data-f="web" aria-pressed="true">WEB / UI,UX</button>
       <button id="f-editorial" data-f="editorial" aria-pressed="false">Editorial</button>
+      <button id="f-event" data-f="event" aria-pressed="false">Event Planning</button>
     </div>
   </section>
   <section class="wpage"><div class="wrap"><div class="grid" id="wgrid"></div></div></section>
@@ -379,6 +388,7 @@ nav a[aria-current=page]::after{transform:scaleX(1)}
         <h4 id="mt"></h4>
         <p id="md"></p>
         <dl id="ml"></dl>
+        <div id="msc"></div>
         <div class="mnav"><button id="mp2">← 이전</button><button id="mn2">다음 →</button></div>
       </aside>
     </div>
@@ -420,18 +430,26 @@ const CATS=[
   {t:'홈데이 매거진',c:'홈데이',s:'매거진',d:'홈 인테리어 브랜드 홈데이의 매거진 편집 디자인입니다.',i:[40]},
   {t:'홈데이 영업특판 브로슈어',c:'홈데이',s:'브로슈어',d:'홈데이 B2B 특판 영업용 브로슈어입니다.',i:[41]},
   {t:'홈데이 전단지',c:'홈데이',s:'전단 · 프로모션',d:'홈데이 할인 프로모션 전단과 포스터입니다.',i:[42]}
+ ]},
+ {id:'event',name:'Event Planning',desc:'From concept to on-site execution, we plan and direct every touchpoint of an event as one brand experience.',feature:true,items:[
+  {t:'Paju, Deo Saerok — Vision Declaration Ceremony',c:'Paju City (파주시)',s:'Total creative direction',
+   d:"Total creative direction for Paju City's vision declaration ceremony for the transformation of the Yeonpung district (Paju Civic Hall, December 16, 2025). Flo-D planned the event and its brand concept, “Paju, Deo Saerok · Yeonpung Re:born — Weaving the city's memory anew,” and produced every touchpoint: vision and interview films, poster, placards, banners, run of show and mobile invitation.",
+   i:['e1','e2','e3','e4','e5','e6'],cap:['Poster','Mobile invitation','Placard & banner','Stage & backdrop','On-site placard','Timeline standees'],
+   scope:['Event planning','Brand planning','Vision & interview films','Poster','Placard','Banner','Run of show','Promotional materials','Mobile invitation']}
  ]}
 ];
-const pad=n=>String(n).padStart(2,'0');
+const pad=n=>typeof n==='string'?n:String(n).padStart(2,'0');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SHOW=9, all=[];
+const chips=it=>`<ul class="chips">${it.scope.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const featGrid=it=>`<div class="grid feat">${it.i.map((p,k)=>`<button class="card${k===0?' big':''}" data-i="${all.indexOf(it)}" data-k="${k}" aria-label="${esc(it.t)} · ${esc(it.cap[k])}"><img src="img/t/${p}.webp" alt="" loading="lazy" decoding="async"><span class="cap"><b>${esc(it.cap[k])}</b><small>${esc(it.t)}</small></span><span class="plus"></span></button>`).join('')}</div>`;
 CATS.forEach(c=>c.items.forEach(it=>{it.cat=c.name;all.push(it)}));
 
 document.getElementById('cats').innerHTML=CATS.map(c=>`
  <div class="cat rv" id="${c.id}">
-  <div class="side"><h3>${c.name}</h3><p>${esc(c.desc)}</p></div>
+  <div class="side"><h3>${c.name}</h3><p>${esc(c.desc)}</p>${c.feature?chips(c.items[0]):''}</div>
   <div>
-   <div class="grid">${c.items.map((it,k)=>`<button class="card${k>=SHOW?' hide':''}" data-i="${all.indexOf(it)}" aria-label="${esc(it.t)} 자세히 보기">
+   ${c.feature?featGrid(c.items[0]):''}<div class="grid"${c.feature?' hidden':''}>${c.items.map((it,k)=>`<button class="card${k>=SHOW?' hide':''}" data-i="${all.indexOf(it)}" aria-label="${esc(it.t)} 자세히 보기">
      <img src="img/t/${pad(it.i[0])}.webp" alt="" loading="lazy" decoding="async">
      <span class="cap"><b>${esc(it.t)}</b><small>${esc(it.c)} · ${esc(it.s)}</small></span><span class="plus"></span></button>`).join('')}</div>
    ${c.items.length>SHOW?`<button class="more" data-cat="${c.id}" aria-expanded="false">더보기</button>`:''}
@@ -459,7 +477,9 @@ const wgrid=document.getElementById('wgrid');
 const card=(it,extra='')=>`<button class="card${extra}" data-i="${all.indexOf(it)}" aria-label="${esc(it.t)} 자세히 보기"><img src="img/t/${pad(it.i[0])}.webp" alt="" decoding="async"><span class="cap"><b>${esc(it.t)}</b><small>${esc(it.c)} · ${esc(it.s)}</small></span><span class="plus"></span></button>`;
 let wf='web';
 function renderWork(){
-  wgrid.innerHTML=CATS.find(c=>c.id===wf).items.map(it=>card(it)).join('');
+  const cc=CATS.find(c=>c.id===wf);
+  wgrid.className=cc.feature?'':'grid';
+  wgrid.innerHTML=cc.feature?`<p class="wdesc">${esc(cc.desc)}</p>`+chips(cc.items[0])+featGrid(cc.items[0]):cc.items.map(it=>card(it)).join('');
   document.querySelectorAll('.pills button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===wf)));
 }
 document.querySelectorAll('.pills button').forEach(b=>b.addEventListener('click',()=>{wf=b.dataset.f;renderWork()}));
@@ -486,6 +506,8 @@ function fill(n){
   document.getElementById('md').textContent=it.d;
   document.getElementById('mc').textContent=`${it.cat} · ${n+1} / ${all.length}`;
   document.getElementById('ml').innerHTML=[['Client',it.c],['Scope',it.s],['Category',it.cat]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+  document.getElementById('ml').insertAdjacentHTML('afterend','');
+  const sc=document.getElementById('msc');sc.innerHTML=it.scope?chips(it):'';
   mi.innerHTML=it.i.map((p,k)=>`<img src="img/f/${pad(p)}.webp" alt="${esc(it.t)} 이미지 ${k+1}" decoding="async">`).join('');
   sheet.scrollTop=0;
 }
@@ -510,7 +532,7 @@ function close(){
   lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true});
 }
 const step=d=>fill((cur+d+all.length)%all.length);
-document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openAt(+c.dataset.i,c)});
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;openAt(+c.dataset.i,+c.dataset.k?null:c);const k=+c.dataset.k;if(k)setTimeout(()=>mi.children[k]?.scrollIntoView({behavior:'smooth',block:'start'}),120)});
 document.getElementById('mx').addEventListener('click',close);
 M.querySelector('.dim').addEventListener('click',close);
 sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.classList.contains('mbody'))close()});
