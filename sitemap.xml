@@ -1,4 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://flodagency.com/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://flodagency.com/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://flodagency.com/img/f/32.webp</image:loc><image:title>LG webOS Summit 2024 — LG전자</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/31.webp</image:loc><image:title>CES 2025 출장 안내 사이트 — 현대드림투어</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/23.webp</image:loc><image:title>Asia Pacific VIP Partners Invitation 2024 — 현대그룹</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/30.webp</image:loc><image:title>장기근속 포상 여행 사이트 — 현대그룹</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/11.webp</image:loc><image:title>HMG Metaplant America — 현대자동차그룹</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/28.webp</image:loc><image:title>TUCION 브랜드 사이트 — 투시온</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/24.webp</image:loc><image:title>ASPA 2023 — ASPA</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/34.webp</image:loc><image:title>PERPET MATCH — 퍼펫</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/27.webp</image:loc><image:title>TEMPUR 이벤트 · 아카이빙 — 템퍼</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/15.webp</image:loc><image:title>유진에너팜 회사소개 사이트 — 유진에너팜</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/16.webp</image:loc><image:title>유진아이티서비스 회사소개 사이트 — 유진아이티서비스</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/25.webp</image:loc><image:title>유진초저온 회사소개 사이트 — 유진초저온</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/26.webp</image:loc><image:title>유통 솔루션 EU TRADE — 유통 솔루션</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/33.webp</image:loc><image:title>필로스의원 — 필로스의원</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/18.webp</image:loc><image:title>FLXR 앱 — FLXR</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/19.webp</image:loc><image:title>오땡큐페이 앱 — 오땡큐페이</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/21.webp</image:loc><image:title>CARPEOPLE 앱 — 카피플</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/03.webp</image:loc><image:title>하츠 공기관리 앱 — 하츠</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/04.webp</image:loc><image:title>모바일 앱 UI — Mobile</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/43.webp</image:loc><image:title>화이트햇 스쿨 포스터 · 리플렛 — 화이트햇 스쿨</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/36.webp</image:loc><image:title>상생상회 카탈로그 — 상생상회</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/22.webp</image:loc><image:title>LG전자 브로슈어 — LG전자</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/37.webp</image:loc><image:title>유진 스마트 모듈 브로슈어 — 유진기업</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/39.webp</image:loc><image:title>파이어캅 카탈로그 — 파이어캅</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/35.webp</image:loc><image:title>복권위원회 사회공헌백서 — 복권위원회</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/38.webp</image:loc><image:title>KOICA 리플렛 — 코이카</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/40.webp</image:loc><image:title>홈데이 매거진 — 홈데이</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/41.webp</image:loc><image:title>홈데이 영업특판 브로슈어 — 홈데이</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/42.webp</image:loc><image:title>홈데이 전단지 — 홈데이</image:title></image:image>
+    <image:image><image:loc>https://flodagency.com/img/f/e1.webp</image:loc><image:title>Paju, Deo Saerok — Vision Declaration Ceremony — Paju City (파주시)</image:title></image:image>
+  </url>
 </urlset>
